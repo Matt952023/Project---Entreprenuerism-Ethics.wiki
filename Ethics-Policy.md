@@ -1,2 +1,4 @@
-1. AI Systems designed with Safety and Security
-Our company strives to ensure our self-driving is held to the highest scrutiny for safety and security. A core priority is to make sure the AI system will not malfunction during operation and to design safety nets to prevent injuries from occurring. Our vehicles will be rigorously tested during the development phase as well as routine maintenance checks after the vehicle enters the public market.
+1. Positively benefitting human society
+Our decisions in the company will account for the potential impacts on the social and economic factors of human society. We will respect fundamental human rights and societal norms when developing and constructing our AI vehicles. We will follow the laws and regulations of the countries we operate in.
+2. AI Systems designed with Safety and Security
+Our company strives to ensure our self-driving is held to the highest scrutiny for safety and security. A core priority is to make sure the AI system will not malfunction during operation and to design safety nets to prevent harm to the users. Our vehicles will be rigorously tested during the development phase as well as routine maintenance checks after the vehicle enters the public market.
