@@ -1,0 +1,2 @@
+1. AI Systems designed with Safety and Security
+Our company strives to ensure our self-driving is held to the highest scrutiny for safety and security. A core priority is to make sure the AI system will not malfunction during operation and to design safety nets to prevent injuries from occurring. Our vehicles will be rigorously tested during the development phase as well as routine maintenance checks after the vehicle enters the public market.
