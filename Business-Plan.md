@@ -1,1 +1,0 @@
-Our company name is Ebai and it is a self-driving car company.
