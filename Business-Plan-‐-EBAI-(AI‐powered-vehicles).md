@@ -14,7 +14,7 @@ C. External Opportunities:
 3. Special Conferences: Proposing our AI-powered vehicles at automotive conferences like AutoTech 2023 can allow us to showcase our company’s innovation and allow for networking opportunities with the industry leaders.
 
 D. Leadership Team:
-![IMG_0927](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/c7206d06-92ff-4c69-b8ac-d919097d9b0b)## ### 
+![IMG_0927](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/c7206d06-92ff-4c69-b8ac-d919097d9b0b) 
 
 1. Luis Angel Ureno - Co-Founder and CEO: Luis Angel Ureno’s extensive background in AI and automotive vehicles helps him take lead in EBAI’s part in building our company’s innovations. With experience in developing and solving AI algorithms for self-driving cars, he is passionate about creating a world of sustainable transportation so that we can fix our crowded roads.
 ![teamdisplayphoto](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/42252cff-759d-4dbf-b0f5-54da55864aeb)
