@@ -8,3 +8,8 @@ We value the rights to privacy of our users and will work diligently to protect 
 We will treat workers with respect and provide working environments that are up to safety standards. We will negotiate with unions when situations arise and find the best solution for both parties. There will be no discrimination based on race, ethnicity, nationality, ideology, religion, belief, origin, social status, class, sex, age, disability, sexual orientation, gender identity, or marital status.
 5. Committed to Accountability -
 We will address concerns and feedback from customers of our product to assess new design features and solutions. We will address mistakes and work hard to correct those issues in a timely manner.
+
+Ethics Board
+Alex Karp
+Tobi Lütke
+Meredith Whittaker
