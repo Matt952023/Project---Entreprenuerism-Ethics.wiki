@@ -30,7 +30,7 @@ difference. But we fear that we could be the straw that broke the camel's
 back. We believe that every inch of effort matters and won’t be
 overlooked when it comes to the welfare of humanity.
 # Summary
-Humanity
-Sustainable
-Innovation
-Safety
+* Humanity
+* Sustainable
+* Innovation
+* Safety
