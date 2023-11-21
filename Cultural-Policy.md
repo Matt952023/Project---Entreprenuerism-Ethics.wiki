@@ -33,4 +33,4 @@ overlooked when it comes to the welfare of humanity.
 Humanity
 Sustainable
 Innovation
-Safet
+Safety
