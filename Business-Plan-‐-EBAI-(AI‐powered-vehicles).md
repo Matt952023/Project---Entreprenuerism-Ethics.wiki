@@ -17,9 +17,12 @@ D. Leadership Team:
 ![IMG_0927](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/c7206d06-92ff-4c69-b8ac-d919097d9b0b) 
 
 1. Luis Angel Ureno - Co-Founder and CEO: Luis Angel Ureno’s extensive background in AI and automotive vehicles helps him take lead in EBAI’s part in building our company’s innovations. With experience in developing and solving AI algorithms for self-driving cars, he is passionate about creating a world of sustainable transportation so that we can fix our crowded roads.
+
 ![teamdisplayphoto](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/42252cff-759d-4dbf-b0f5-54da55864aeb)
 
 2. Matthew Zhang - Co-Founder and COO: Matthew brings a ton of experience in project management as well as logistics. His expertise in scaling operations and managing partnerships with other automotive companies are important for the growth of EBAI.
+
+![312529803_6240162942665506_5995611297477957889_n_1](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/f8036c9e-3f95-4763-9971-d38a41f9e086)
 
 3. Kenny Cordeiro - Co-Founder and CTO: Kenny can create any vision that EBAI needs. He has a strong background in AI and machine learning. His technical expertise is important in developing the AI computer systems to power our AI vehicles.
 
@@ -42,7 +45,8 @@ understand our consumers' needs.
 
 3. Objective: Enhance environmental sustainability.
 - Key Result 1: Growing and creating partnerships with renewable energy (Example: Solar
-Companies) providers for our AI-powered vehicle charging within 2-3 years of production. - Key Result 2: Achieving at least a 20% reduction in carbon emissions per vehicle in the
+Companies) providers for our AI-powered vehicle charging within 2-3 years of production. 
+- Key Result 2: Achieving at least a 20% reduction in carbon emissions per vehicle in the
 United States compared to the automotive industry standards within 3 years.
 - Key Result 3: Planting 100,000 trees throughout the US as an environmental initiative within
 4 years.
