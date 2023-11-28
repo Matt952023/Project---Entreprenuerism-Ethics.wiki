@@ -22,7 +22,8 @@ D. Leadership Team:
 
 2. Matthew Zhang - Co-Founder and COO: Matthew brings a ton of experience in project management as well as logistics. His expertise in scaling operations and managing partnerships with other automotive companies are important for the growth of EBAI.
 
-![312529803_6240162942665506_5995611297477957889_n_1](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/f8036c9e-3f95-4763-9971-d38a41f9e086)
+![312529803_6240162942665506_5995611297477957889_n_1](https://github.com/Matt952023/Project---Entreprenuerism-Ethics/assets/100107873/2c3ccb36-d47d-4cb3-919d-f51a2a32566c)
+
 
 3. Kenny Cordeiro - Co-Founder and CTO: Kenny can create any vision that EBAI needs. He has a strong background in AI and machine learning. His technical expertise is important in developing the AI computer systems to power our AI vehicles.
 
