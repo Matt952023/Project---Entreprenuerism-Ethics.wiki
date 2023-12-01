@@ -6,14 +6,14 @@
 
 
 
-* Description: Create a non-functional prototype of the autonomous electric car to gather user feedback on design, user interface, and overall concept.
+Description: Create a non-functional prototype of the autonomous electric car to gather user feedback on design, user interface, and overall concept.
 
 
 
-* Prototype Creation:
+###  Prototype Creation:
 
-Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
-Method: Utilize a combination of off-the-shelf RC car components for basic movement simulation, integrate a mock dashboard with interactive elements to simulate AI interaction.
+* Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
+* Method: Utilize a combination of off-the-shelf RC car components for basic movement simulation, integrate a mock dashboard with interactive elements to simulate AI interaction.
 
 
 
@@ -68,7 +68,7 @@ Social Media Challenges: Launch hashtag campaigns encouraging users to share the
 
 
 
-* Description: Initiate pilot programs to test market acceptance and operational challenges of AI-powered vehicles in five major cities.
+Description: Initiate pilot programs to test market acceptance and operational challenges of AI-powered vehicles in five major cities.
 
 
 
@@ -125,7 +125,7 @@ Surveys and Interviews: Conduct on-site surveys and interviews with participants
 
 
 
-* Description: Simulate the entry into the European market to understand challenges and opportunities without committing significant resources.
+Description: Simulate the entry into the European market to understand challenges and opportunities without committing significant resources.
 
 
 
