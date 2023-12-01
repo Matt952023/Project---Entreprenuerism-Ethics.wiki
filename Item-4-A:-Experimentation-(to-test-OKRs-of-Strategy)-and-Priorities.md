@@ -17,19 +17,19 @@ Description: Create a non-functional prototype of the autonomous electric car to
 
 
 
-* Tools:
-3D Printing Software: Autodesk Fusion 360, Ultimaker Cura.
-Simulation Software: Unity or Unreal Engine for creating a virtual prototype.
+###  Tools:
+* 3D Printing Software: Autodesk Fusion 360, Ultimaker Cura.
+* Simulation Software: Unity or Unreal Engine for creating a virtual prototype.
 
-* Design Collaboration: Slack or Microsoft Teams for team communication and collaboration.
+###  Design Collaboration: Slack or Microsoft Teams for team communication and collaboration.
 
 
 
-* Customer Involvement:
+###  Customer Involvement:
 
-Prototype Showcases: Host local events or collaborate with existing automotive expos to showcase the prototype.
-Online Surveys: Share interactive demos through a website and collect user feedback through surveys.
-Social Media Engagement: Utilize platforms like Instagram and Twitter for continuous interaction and feedback.
+* Prototype Showcases: Host local events or collaborate with existing automotive expos to showcase the prototype.
+* Online Surveys: Share interactive demos through a website and collect user feedback through surveys.
+* Social Media Engagement: Utilize platforms like Instagram and Twitter for continuous interaction and feedback.
 
 
 
@@ -37,7 +37,7 @@ Social Media Engagement: Utilize platforms like Instagram and Twitter for contin
 
 
 
-* Description: Develop a concept prototype of an AI-powered electric scooter, focusing on user experience and integration of AI features for local transportation needs.
+Description: Develop a concept prototype of an AI-powered electric scooter, focusing on user experience and integration of AI features for local transportation needs.
 
 
 
