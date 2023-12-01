@@ -12,33 +12,29 @@
 
 * Prototype Creation:
 
- > Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
+Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
 
- > Method: Utilize a combination of off-the-shelf RC car components for basic movement simulation, integrate a mock dashboard with interactive elements to simulate AI interaction.
+Method: Utilize a combination of off-the-shelf RC car components for basic movement simulation, integrate a mock dashboard with interactive elements to simulate AI interaction.
 
 
 
-Tools:
-
+* Tools:
 3D Printing Software: Autodesk Fusion 360, Ultimaker Cura.
-
 Simulation Software: Unity or Unreal Engine for creating a virtual prototype.
 
--Design Collaboration: Slack or Microsoft Teams for team communication and collaboration.
+* Design Collaboration: Slack or Microsoft Teams for team communication and collaboration.
 
 
 
-Customer Involvement:
+* Customer Involvement:
 
 Prototype Showcases: Host local events or collaborate with existing automotive expos to showcase the prototype.
-
 Online Surveys: Share interactive demos through a website and collect user feedback through surveys.
-
 Social Media Engagement: Utilize platforms like Instagram and Twitter for continuous interaction and feedback.
 
 
 
-Experiment 2: AI-Powered Electric Scooter for Residential/Local Transportation
+# Experiment 2: AI-Powered Electric Scooter for Residential/Local Transportation
 
 
 
@@ -74,7 +70,7 @@ Social Media Challenges: Launch hashtag campaigns encouraging users to share the
 
 
 
-Experiment 3: Pilot Programs in Five Major US Cities
+# Experiment 3: Pilot Programs in Five Major US Cities
 
 
 
