@@ -38,11 +38,11 @@ Social Media Engagement: Utilize platforms like Instagram and Twitter for contin
 
 
 
-Description: Develop a concept prototype of an AI-powered electric scooter, focusing on user experience and integration of AI features for local transportation needs.
+* Description: Develop a concept prototype of an AI-powered electric scooter, focusing on user experience and integration of AI features for local transportation needs.
 
 
 
-Prototype Creation:
+* Prototype Creation:
 
 Materials:* Use a basic scooter frame with added lightweight sensors for simulation.
 
@@ -70,7 +70,7 @@ Social Media Challenges: Launch hashtag campaigns encouraging users to share the
 
 
 
-# Experiment 3: Pilot Programs in Five Major US Cities
+## Experiment 3: Pilot Programs in Five Major US Cities
 
 
 
