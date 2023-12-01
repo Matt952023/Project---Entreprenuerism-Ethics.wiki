@@ -2,17 +2,17 @@
 
 
 
-Experiment 1: Rapid Prototyping for Autonomous Electric Car
+# Experiment 1: Rapid Prototyping for Autonomous Electric Car
 
 
 
-Description: Create a non-functional prototype of the autonomous electric car to gather user feedback on design, user interface, and overall concept.
+* Description: Create a non-functional prototype of the autonomous electric car to gather user feedback on design, user interface, and overall concept.
 
 
 
-Prototype Creation:
+* Prototype Creation:
 
-Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
+> Materials: Use lightweight materials like foam, cardboard, and 3D-printed components.
 
 Method: Utilize a combination of off-the-shelf RC car components for basic movement simulation, integrate a mock dashboard with interactive elements to simulate AI interaction.
 
