@@ -1,8 +1,8 @@
-## Objective: Develop a Range of AI-Powered Vehicles
+# Objective: Develop a Range of AI-Powered Vehicles
 
 
 
-# Experiment 1: Rapid Prototyping for Autonomous Electric Car
+## Experiment 1: Rapid Prototyping for Autonomous Electric Car
 
 
 
@@ -34,7 +34,7 @@ Social Media Engagement: Utilize platforms like Instagram and Twitter for contin
 
 
 
-# Experiment 2: AI-Powered Electric Scooter for Residential/Local Transportation
+## Experiment 2: AI-Powered Electric Scooter for Residential/Local Transportation
 
 
 
